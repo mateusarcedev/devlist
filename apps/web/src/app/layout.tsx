@@ -1,3 +1,4 @@
+import { Analytics } from '@vercel/analytics/next'
 import Footer from '@/components/Footer'
 import Navbar from '@/components/Navbar'
 import DevhubAiSearch from '@/components/DevhubAiSearch'
@@ -53,6 +54,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
               </div>
               <Footer />
               <DevhubAiSearch />
+              <Analytics />
             </div>
           </QueryProvider>
         </AuthProvider>
